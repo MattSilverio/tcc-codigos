@@ -1,0 +1,42 @@
+# Requirements para Fine-tuning CodeBERT
+# TCC - Detecção de Vulnerabilidades
+# Versões compatíveis testadas
+
+# PyTorch 2.x (compatível com Transformers 4.x)
+torch>=2.0.0,<2.3.0
+torchvision>=0.15.0,<0.18.0
+torchaudio>=2.0.0,<2.3.0
+
+# Para GPU CUDA 11.8 (descomente se tiver GPU NVIDIA)
+# torch>=2.0.0+cu118
+# torchvision>=0.15.0+cu118
+# torchaudio>=2.0.0+cu118
+# --extra-index-url https://download.pytorch.org/whl/cu118
+
+# Para GPU CUDA 12.1 (descomente se tiver GPU NVIDIA nova)
+# torch>=2.0.0+cu121
+# torchvision>=0.15.0+cu121
+# torchaudio>=2.0.0+cu121
+# --extra-index-url https://download.pytorch.org/whl/cu121
+
+# Transformers e Hugging Face (versões compatíveis)
+transformers>=4.30.0,<4.40.0
+tokenizers>=0.13.0,<0.20.0
+datasets>=2.10.0,<2.20.0
+accelerate>=0.20.0,<0.30.0
+
+# Análise de dados
+pandas>=1.5.0,<2.1.0
+numpy>=1.21.0,<1.25.0
+
+# Machine Learning
+scikit-learn>=1.2.0,<1.4.0
+
+# Visualizações
+matplotlib>=3.6.0,<3.8.0
+seaborn>=0.11.0,<0.13.0
+
+# Utilitários
+tqdm>=4.64.0,<5.0.0
+requests>=2.28.0,<3.0.0
+joblib>=1.2.0,<1.4.0
