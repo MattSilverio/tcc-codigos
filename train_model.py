@@ -98,7 +98,7 @@ class CodeBERTTrainer:
             "Object.assign(settings, query.options)", "$(div).html(form.data)",
         ]
         
-        # CÓDIGO SEGURO - Alternativas seguras
+        
         safe_patterns = [
             # Safe alternatives to eval
             "JSON.parse(sanitizedInput)", "parseInt(userNumber, 10)",
@@ -174,7 +174,7 @@ class CodeBERTTrainer:
         np.random.shuffle(combined)
         all_codes, all_labels = zip(*combined)
         
-        print(f"✅ Dataset criado:")
+        print(f" Dataset criado:")
         print(f"   Vulneráveis: {len(vulnerable_patterns)} exemplos")
         print(f"   Seguros: {len(safe_patterns)} exemplos")
         print(f"   Total: {len(all_codes)} exemplos")
@@ -185,17 +185,17 @@ class CodeBERTTrainer:
     def train_model(self, codes: List[str], labels: List[int], epochs: int = 10):
         """Treina o modelo CodeBERT"""
         
-        print(f"🎯 Treinando CodeBERT por {epochs} epochs...")
+        print(f"Treinando CodeBERT por {epochs} epochs...")
         
         # Dividir dados
         train_codes, val_codes, train_labels, val_labels = train_test_split(
             codes, labels, test_size=0.2, random_state=42, stratify=labels
         )
         
-        print(f"📊 Train: {len(train_codes)}, Val: {len(val_codes)}")
+        print(f"Train: {len(train_codes)}, Val: {len(val_codes)}")
         
         # Tokenizar
-        print("🔤 Tokenizando dados...")
+        print("Tokenizando dados...")
         train_encodings = self.tokenizer(
             train_codes, truncation=True, padding=True, max_length=256, return_tensors='pt'
         )
@@ -270,8 +270,8 @@ class CodeBERTTrainer:
                     print(f"   Early stopping - sem melhoria por {patience} epochs")
                     break
         
-        print(f"\n✅ Treinamento concluído!")
-        print(f"🏆 Melhor val accuracy: {best_val_acc:.4f}")
+        print(f"\nTreinamento concluído!")
+        print(f"Melhor val accuracy: {best_val_acc:.4f}")
         
         # Teste final
         self._test_model_with_examples()
@@ -380,10 +380,10 @@ def main():
     with open(history_path, 'w') as f:
         json.dump(training_history, f, indent=2)
     
-    print(f"\n🎉 TREINAMENTO CONCLUÍDO!")
-    print(f"📁 Modelo salvo em: {model_path}")
-    print(f"📊 Histórico em: {history_path}")
-    print(f"\n💡 Para usar o modelo:")
+    print(f"\nTREINAMENTO CONCLUÍDO!")
+    print(f"Modelo salvo em: {model_path}")
+    print(f"Histórico em: {history_path}")
+    print(f"\nPara usar o modelo:")
     print(f"   python analyze_with_model.py")
 
 if __name__ == "__main__":
