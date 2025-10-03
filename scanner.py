@@ -1,0 +1,108 @@
+import os
+import re
+import json
+import argparse
+
+# --- Padrões de vulnerabilidades (regex heurísticas) ---
+PATTERNS = {
+    # === Injeções ===
+    "sql_injection_risk": r"SELECT\s+.*(\+|\$\{)",  # SQL concatenado
+    "nosql_injection": r"\{.*(\$where|\$regex|\$gt|\$lt).*:.*req\.",  # Mongo injection
+    "code_injection": r"(eval|exec|Function|child_process\.exec|vm\.runIn)",  # Code injection
+    "template_injection": r"(handlebars|mustache|ejs|pug|res\.render).*(req\.|user\.)",  # SSTI
+
+    # === SSRF / Request forgery ===
+    "ssrf_risk": r"(http\.get|axios\.get|fetch|request).*(req\.|user\.)",  # SSRF básico
+
+    # === XSS ===
+    "xss_risk_innerHTML": r"\.innerHTML\s*=",  # uso de innerHTML
+    "xss_risk_document_write": r"document\.write\s*\(",  # document.write
+    "xss_risk_jquery_html": r"\.html\s*\(",  # jQuery.html()
+
+    # === Path Traversal / File Issues ===
+    "path_traversal": r"(fs\.readFile|fs\.writeFile|path\.join).*(req\.|user\.)",
+    "zip_slip": r"(adm-zip|unzipper).*extract",  # extração de arquivos sem validação
+    "arbitrary_file_access": r"(fs\.readFileSync|fs\.writeFileSync).*(req\.|user\.)",
+
+    # === Regex DoS ===
+    "redos": r"new\s+RegExp\s*\(.*req\.",
+
+    # === Criptografia / Autenticação ===
+    "insecure_randomness": r"(Math\.random|crypto\.createHash\('md5'|'sha1')|md5\()",  # RNG fraco
+    "hardcoded_secret": r"(api_key|secret|password)\s*=\s*['\"][A-Za-z0-9/+=]{8,}",  # Segredo hardcoded
+    "jwt_usage": r"jwt\.(sign|verify|decode)",  # uso de JWT
+    "weak_password_hash": r"(md5|sha1|bcrypt\.hashSync\(.*1\))",  # hash fraco ou bcrypt com custo baixo
+
+    # === Web App Issues ===
+    "csrf_missing": r"(express|fastify).*app\.use\(",  # se não houver csurf, levantar alerta
+    "rate_limiting_missing": r"(express|fastify).*app\.use\(",  # idem (pode ser validado)
+    "open_cors": r"Access-Control-Allow-Origin.*\*",  # CORS permissivo
+
+    # === Prototype Pollution ===
+    "prototype_pollution": r"(lodash\.merge|Object\.assign|JSON\.parse)\(.*req\.",
+
+    # === Logging / Info Disclosure ===
+    "sensitive_logging": r"(console\.log|logger\.).*(password|secret|token)",
+
+    # === Redirecionamento inseguro ===
+    "open_redirect": r"res\.redirect\s*\(.*req\.",
+
+    # === Inclusão de código / scripts externos ===
+    "untrusted_source_inclusion": r"<script.*src=.*http.*>",
+}
+
+def scan_file(file_path: str):
+    """
+    Escaneia um arquivo em busca de padrões definidos em PATTERNS.
+    Retorna lista de achados.
+    """
+    findings = []
+    try:
+        with open(file_path, "r", encoding="utf-8", errors="ignore") as f:
+            lines = f.readlines()
+            for i, line in enumerate(lines, start=1):
+                for key, pattern in PATTERNS.items():
+                    if re.search(pattern, line, re.IGNORECASE):
+                        findings.append({
+                            "key": key,
+                            "file": file_path,
+                            "line": i,
+                            "text": line.strip()
+                        })
+    except Exception as e:
+        print(f"[SCANNER] Erro ao ler {file_path}: {e}")
+    return findings
+
+def scan_directory(directory: str):
+    """
+    Escaneia recursivamente um diretório procurando vulnerabilidades.
+    """
+    all_findings = []
+    for root, _, files in os.walk(directory):
+        for file in files:
+            if file.endswith((".js", ".ts", ".py", ".java", ".go")):  # linguagens alvo
+                path = os.path.join(root, file)
+                file_findings = scan_file(path)
+                all_findings.extend(file_findings)
+    return all_findings
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description="Scanner de vulnerabilidades baseado em regex.")
+    parser.add_argument("target", help="Diretório ou arquivo a ser escaneado.")
+    parser.add_argument("--output", default="fatos.json", help="Arquivo de saída (JSON).")
+    args = parser.parse_args()
+
+    if os.path.isdir(args.target):
+        findings = scan_directory(args.target)
+    else:
+        findings = scan_file(args.target)
+
+    report = {
+        "scanner": "RegexSec Scanner Turbo",
+        "security_evidence": findings
+    }
+
+    with open(args.output, "w", encoding="utf-8") as f:
+        json.dump(report, f, indent=2, ensure_ascii=False)
+
+    print(f"[SCANNER] Scan concluído. {len(findings)} evidências encontradas. Salvo em {args.output}")

@@ -1,2 +1,4 @@
 venv/
 models/
+.env
+.python-version

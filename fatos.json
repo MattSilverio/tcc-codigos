@@ -1,0 +1,83 @@
+{
+  "scanner": "RegexSec Scanner Turbo",
+  "security_evidence": [
+    {
+      "key": "code_injection",
+      "file": "./data/juice-shop-source/data/static/codefixes/dbSchemaChallenge_1.ts",
+      "line": 1,
+      "text": "export function searchProducts () {"
+    },
+    {
+      "key": "code_injection",
+      "file": "./data/juice-shop-source/data/static/codefixes/dbSchemaChallenge_2_correct.ts",
+      "line": 1,
+      "text": "export function searchProducts () {"
+    },
+    {
+      "key": "code_injection",
+      "file": "./data/juice-shop-source/data/static/codefixes/forgedReviewChallenge_1.ts",
+      "line": 1,
+      "text": "export function updateProductReviews () {"
+    },
+    {
+      "key": "code_injection",
+      "file": "./data/juice-shop-source/data/static/codefixes/forgedReviewChallenge_2_correct.ts",
+      "line": 1,
+      "text": "export function updateProductReviews () {"
+    },
+    {
+      "key": "code_injection",
+      "file": "./data/juice-shop-source/data/static/codefixes/forgedReviewChallenge_3.ts",
+      "line": 1,
+      "text": "export function updateProductReviews () {"
+    },
+    {
+      "key": "code_injection",
+      "file": "./data/juice-shop-source/data/static/codefixes/noSqlReviewsChallenge_1.ts",
+      "line": 1,
+      "text": "export function updateProductReviews () {"
+    },
+    {
+      "key": "code_injection",
+      "file": "./data/juice-shop-source/data/static/codefixes/noSqlReviewsChallenge_2.ts",
+      "line": 1,
+      "text": "export function updateProductReviews () {"
+    },
+    {
+      "key": "code_injection",
+      "file": "./data/juice-shop-source/data/static/codefixes/noSqlReviewsChallenge_3_correct.ts",
+      "line": 1,
+      "text": "export function updateProductReviews () {"
+    },
+    {
+      "key": "code_injection",
+      "file": "./data/juice-shop-source/data/static/codefixes/unionSqlInjectionChallenge_1.ts",
+      "line": 1,
+      "text": "export function searchProducts () {"
+    },
+    {
+      "key": "code_injection",
+      "file": "./data/juice-shop-source/data/static/codefixes/unionSqlInjectionChallenge_2_correct.ts",
+      "line": 1,
+      "text": "export function searchProducts () {"
+    },
+    {
+      "key": "code_injection",
+      "file": "./data/juice-shop-source/data/static/codefixes/unionSqlInjectionChallenge_3.ts",
+      "line": 1,
+      "text": "export function searchProducts () {"
+    },
+    {
+      "key": "code_injection",
+      "file": "./data/juice-shop-source/frontend/src/assets/private/dat.gui.min.js",
+      "line": 1,
+      "text": "var dat=dat||{};dat.gui=dat.gui||{};dat.utils=dat.utils||{};dat.controllers=dat.controllers||{};dat.dom=dat.dom||{};dat.color=dat.color||{};dat.utils.css=function(){return{load:function(e,a){a=a||document;var b=a.createElement(\"link\");b.type=\"text/css\";b.rel=\"stylesheet\";b.href=e;a.getElementsByTagName(\"head\")[0].appendChild(b)},inject:function(e,a){a=a||document;var b=document.createElement(\"style\");b.type=\"text/css\";b.innerHTML=e;a.getElementsByTagName(\"head\")[0].appendChild(b)}}}();"
+    },
+    {
+      "key": "xss_risk_innerHTML",
+      "file": "./data/juice-shop-source/frontend/src/assets/private/dat.gui.min.js",
+      "line": 1,
+      "text": "var dat=dat||{};dat.gui=dat.gui||{};dat.utils=dat.utils||{};dat.controllers=dat.controllers||{};dat.dom=dat.dom||{};dat.color=dat.color||{};dat.utils.css=function(){return{load:function(e,a){a=a||document;var b=a.createElement(\"link\");b.type=\"text/css\";b.rel=\"stylesheet\";b.href=e;a.getElementsByTagName(\"head\")[0].appendChild(b)},inject:function(e,a){a=a||document;var b=document.createElement(\"style\");b.type=\"text/css\";b.innerHTML=e;a.getElementsByTagName(\"head\")[0].appendChild(b)}}}();"
+    }
+  ]
+}

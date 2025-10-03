@@ -1,0 +1,333 @@
+{
+    "stride_threat_model": {
+        "Spoofing": [
+            {
+                "risk_description": "Authentication Bypass via SQL Injection",
+                "justification": "The 'sql_injection_risk' evidence demonstrates the presence of vulnerable SQL queries in the application. If similar vulnerabilities exist within authentication mechanisms (e.g., login handlers), an attacker could craft malicious input to bypass authentication, log in as another user, or impersonate privileged accounts.",
+                "supporting_evidence": [
+                    {
+                        "key": "sql_injection_risk",
+                        "file": "data/static/codefixes/dbSchemaChallenge_1.ts"
+                    }
+                ]
+            },
+            {
+                "risk_description": "Impersonation via Hardcoded Secrets/Credentials",
+                "justification": "Multiple instances of 'secret_in_code' expose sensitive credentials (e.g., passwords) directly within the source code. An attacker discovering these secrets can use them to log in and impersonate legitimate users, including administrators, as indicated by references to 'loginAdminChallenge' and 'testingPassword'.",
+                "supporting_evidence": [
+                    {
+                        "key": "secret_in_code",
+                        "file": "data/static/codefixes/loginAdminChallenge_1.ts"
+                    },
+                    {
+                        "key": "secret_in_code",
+                        "file": "data/static/codefixes/loginAdminChallenge_2.ts"
+                    },
+                    {
+                        "key": "secret_in_code",
+                        "file": "data/static/codefixes/loginBenderChallenge_1.ts"
+                    },
+                    {
+                        "key": "secret_in_code",
+                        "file": "data/static/codefixes/loginBenderChallenge_3.ts"
+                    },
+                    {
+                        "key": "secret_in_code",
+                        "file": "data/static/codefixes/loginBenderChallenge_4.ts"
+                    },
+                    {
+                        "key": "secret_in_code",
+                        "file": "data/static/codefixes/loginJimChallenge_2.ts"
+                    },
+                    {
+                        "key": "secret_in_code",
+                        "file": "data/static/codefixes/loginJimChallenge_4.ts"
+                    },
+                    {
+                        "key": "secret_in_code",
+                        "file": "frontend/src/app/login/login.component.ts"
+                    },
+                    {
+                        "key": "secret_in_code",
+                        "file": "frontend/src/app/oauth/oauth.component.spec.ts"
+                    },
+                    {
+                        "key": "secret_in_code",
+                        "file": "frontend/src/app/register/register.component.spec.ts"
+                    },
+                    {
+                        "key": "secret_in_code",
+                        "file": "frontend/src/app/Services/two-factor-auth-service.spec.ts"
+                    },
+                    {
+                        "key": "secret_in_code",
+                        "file": "routes/login.ts"
+                    }
+                ]
+            },
+            {
+                "risk_description": "Session Hijacking / User Impersonation via Cross-Site Scripting (XSS)",
+                "justification": "The 'xss_risk_innerHTML' evidence highlights widespread use of 'innerHTML', which is a common vector for Cross-Site Scripting (XSS). Successful XSS attacks can be used to steal session cookies, authentication tokens, or other credentials, allowing an attacker to hijack a user's session and impersonate them.",
+                "supporting_evidence": [
+                    {
+                        "key": "xss_risk_innerHTML",
+                        "file": "frontend/src/hacking-instructor/index.ts"
+                    },
+                    {
+                        "key": "xss_risk_innerHTML",
+                        "file": "frontend/src/assets/private/dat.gui.min.js"
+                    },
+                    {
+                        "key": "xss_risk_innerHTML",
+                        "file": "frontend/src/assets/private/stats.min.js"
+                    },
+                    {
+                        "key": "xss_risk_innerHTML",
+                        "file": "frontend/src/assets/private/three.js"
+                    }
+                ]
+            },
+            {
+                "risk_description": "JWT Forgery leading to User Impersonation",
+                "justification": "The 'jwt_usage' evidence indicates that JSON Web Tokens are used for authentication and authorization. If the JWT implementation is flawed (e.g., weak signing keys, lack of algorithm validation, or improper signature verification), an attacker could forge or manipulate tokens to impersonate legitimate users and bypass access controls.",
+                "supporting_evidence": [
+                    {
+                        "key": "jwt_usage",
+                        "file": "lib/insecurity.ts"
+                    },
+                    {
+                        "key": "jwt_usage",
+                        "file": "routes/chatbot.ts"
+                    },
+                    {
+                        "key": "jwt_usage",
+                        "file": "routes/verify.ts"
+                    }
+                ]
+            }
+        ],
+        "Tampering": [
+            {
+                "risk_description": "Unauthorized Data Modification/Deletion via SQL Injection",
+                "justification": "The 'sql_injection_risk' evidence explicitly points to a vulnerable SQL query. An attacker can leverage this vulnerability to inject malicious SQL commands that modify, delete, or corrupt data in the underlying database, affecting data integrity.",
+                "supporting_evidence": [
+                    {
+                        "key": "sql_injection_risk",
+                        "file": "data/static/codefixes/dbSchemaChallenge_1.ts"
+                    }
+                ]
+            },
+            {
+                "risk_description": "Website Content/Behavior Tampering via Cross-Site Scripting (XSS)",
+                "justification": "The 'xss_risk_innerHTML' evidence suggests potential XSS vulnerabilities. An attacker can inject malicious scripts into the application that execute in a victim's browser, leading to unauthorized modification of displayed content, alteration of client-side application logic, or redirection to malicious sites.",
+                "supporting_evidence": [
+                    {
+                        "key": "xss_risk_innerHTML",
+                        "file": "frontend/src/hacking-instructor/index.ts"
+                    },
+                    {
+                        "key": "xss_risk_innerHTML",
+                        "file": "frontend/src/assets/private/dat.gui.min.js"
+                    },
+                    {
+                        "key": "xss_risk_innerHTML",
+                        "file": "frontend/src/assets/private/stats.min.js"
+                    },
+                    {
+                        "key": "xss_risk_innerHTML",
+                        "file": "frontend/src/assets/private/three.js"
+                    }
+                ]
+            },
+            {
+                "risk_description": "Unauthorized Modification of Authorization Claims via JWT Tampering",
+                "justification": "The 'jwt_usage' indicates that JWTs are used for authorization. If the application does not sufficiently validate the integrity and claims of received JWTs, an attacker could tamper with the token's payload to alter claims (e.g., user roles, permissions), leading to unauthorized actions or access.",
+                "supporting_evidence": [
+                    {
+                        "key": "jwt_usage",
+                        "file": "lib/insecurity.ts"
+                    },
+                    {
+                        "key": "jwt_usage",
+                        "file": "routes/chatbot.ts"
+                    },
+                    {
+                        "key": "jwt_usage",
+                        "file": "routes/verify.ts"
+                    }
+                ]
+            }
+        ],
+        "Repudiation": [],
+        "Information Disclosure": [
+            {
+                "risk_description": "Sensitive Data Extraction via SQL Injection",
+                "justification": "The 'sql_injection_risk' evidence points to a vulnerable SQL query. An attacker exploiting this can execute arbitrary database queries to extract sensitive information from the database, such as user credentials, personal identifiable information (PII), or internal application data.",
+                "supporting_evidence": [
+                    {
+                        "key": "sql_injection_risk",
+                        "file": "data/static/codefixes/dbSchemaChallenge_1.ts"
+                    }
+                ]
+            },
+            {
+                "risk_description": "Exposure of Hardcoded Sensitive Information",
+                "justification": "Multiple 'secret_in_code' findings directly expose sensitive information (e.g., passwords, tokens) within the application's source code. This directly leads to the disclosure of these secrets to anyone with access to the codebase, potentially compromising accounts or systems.",
+                "supporting_evidence": [
+                    {
+                        "key": "secret_in_code",
+                        "file": "data/static/codefixes/loginAdminChallenge_1.ts"
+                    },
+                    {
+                        "key": "secret_in_code",
+                        "file": "data/static/codefixes/loginAdminChallenge_2.ts"
+                    },
+                    {
+                        "key": "secret_in_code",
+                        "file": "data/static/codefixes/loginBenderChallenge_1.ts"
+                    },
+                    {
+                        "key": "secret_in_code",
+                        "file": "data/static/codefixes/loginBenderChallenge_3.ts"
+                    },
+                    {
+                        "key": "secret_in_code",
+                        "file": "data/static/codefixes/loginBenderChallenge_4.ts"
+                    },
+                    {
+                        "key": "secret_in_code",
+                        "file": "data/static/codefixes/loginJimChallenge_2.ts"
+                    },
+                    {
+                        "key": "secret_in_code",
+                        "file": "data/static/codefixes/loginJimChallenge_4.ts"
+                    },
+                    {
+                        "key": "secret_in_code",
+                        "file": "frontend/src/app/login/login.component.ts"
+                    },
+                    {
+                        "key": "secret_in_code",
+                        "file": "frontend/src/app/oauth/oauth.component.spec.ts"
+                    },
+                    {
+                        "key": "secret_in_code",
+                        "file": "frontend/src/app/payment/payment.component.spec.ts"
+                    },
+                    {
+                        "key": "secret_in_code",
+                        "file": "frontend/src/app/register/register.component.spec.ts"
+                    },
+                    {
+                        "key": "secret_in_code",
+                        "file": "frontend/src/app/Services/two-factor-auth-service.spec.ts"
+                    },
+                    {
+                        "key": "secret_in_code",
+                        "file": "routes/login.ts"
+                    }
+                ]
+            },
+            {
+                "risk_description": "Client-Side Data Leakage via Cross-Site Scripting (XSS)",
+                "justification": "The 'xss_risk_innerHTML' evidence indicates XSS vulnerabilities. An attacker can use injected scripts to steal sensitive client-side data, such as cookies, local storage content, or information from the DOM, leading to unauthorized information disclosure.",
+                "supporting_evidence": [
+                    {
+                        "key": "xss_risk_innerHTML",
+                        "file": "frontend/src/hacking-instructor/index.ts"
+                    },
+                    {
+                        "key": "xss_risk_innerHTML",
+                        "file": "frontend/src/assets/private/dat.gui.min.js"
+                    },
+                    {
+                        "key": "xss_risk_innerHTML",
+                        "file": "frontend/src/assets/private/stats.min.js"
+                    },
+                    {
+                        "key": "xss_risk_innerHTML",
+                        "file": "frontend/src/assets/private/three.js"
+                    }
+                ]
+            },
+            {
+                "risk_description": "Disclosure of Sensitive Information within JWTs",
+                "justification": "The 'jwt_usage' implies that JWTs are used for conveying information between parties. If sensitive data (e.g., PII, internal identifiers, unencrypted session details) is included in the unencrypted payload of a JWT, it can be easily read by anyone who intercepts or obtains the token, leading to information disclosure.",
+                "supporting_evidence": [
+                    {
+                        "key": "jwt_usage",
+                        "file": "lib/insecurity.ts"
+                    },
+                    {
+                        "key": "jwt_usage",
+                        "file": "routes/chatbot.ts"
+                    },
+                    {
+                        "key": "jwt_usage",
+                        "file": "routes/verify.ts"
+                    }
+                ]
+            }
+        ],
+        "Denial of Service": [
+            {
+                "risk_description": "Resource Exhaustion / Application Crash via Malicious SQL Queries",
+                "justification": "The 'sql_injection_risk' evidence shows vulnerable SQL queries. An attacker could exploit this by injecting computationally expensive queries, causing the database or application to consume excessive resources, slow down significantly, or crash, leading to a Denial of Service for legitimate users.",
+                "supporting_evidence": [
+                    {
+                        "key": "sql_injection_risk",
+                        "file": "data/static/codefixes/dbSchemaChallenge_1.ts"
+                    }
+                ]
+            }
+        ],
+        "Elevation of Privilege": [
+            {
+                "risk_description": "Privilege Escalation via SQL Injection",
+                "justification": "The 'sql_injection_risk' indicates SQL injection vulnerabilities. If such a vulnerability exists in a context that can manipulate user roles, permissions, or execute database administrative commands, an attacker could escalate their privileges within the application or even on the underlying database server.",
+                "supporting_evidence": [
+                    {
+                        "key": "sql_injection_risk",
+                        "file": "data/static/codefixes/dbSchemaChallenge_1.ts"
+                    }
+                ]
+            },
+            {
+                "risk_description": "Administrative Privilege Access via Hardcoded Secrets",
+                "justification": "Several 'secret_in_code' findings directly relate to login challenges, particularly 'loginAdminChallenge'. If administrative passwords or keys granting elevated privileges are hardcoded, an attacker who discovers them can bypass normal authorization mechanisms and gain full administrative control over the application.",
+                "supporting_evidence": [
+                    {
+                        "key": "secret_in_code",
+                        "file": "data/static/codefixes/loginAdminChallenge_1.ts"
+                    },
+                    {
+                        "key": "secret_in_code",
+                        "file": "data/static/codefixes/loginAdminChallenge_2.ts"
+                    },
+                    {
+                        "key": "secret_in_code",
+                        "file": "routes/login.ts"
+                    }
+                ]
+            },
+            {
+                "risk_description": "Privilege Escalation through JWT Manipulation",
+                "justification": "The 'jwt_usage' signifies the use of JWTs for authorization. If the application inadequately validates the claims within a JWT, an attacker could modify their token (e.g., changing their user role from 'user' to 'admin' or altering user ID) to gain higher privileges than legitimately assigned.",
+                "supporting_evidence": [
+                    {
+                        "key": "jwt_usage",
+                        "file": "lib/insecurity.ts"
+                    },
+                    {
+                        "key": "jwt_usage",
+                        "file": "routes/chatbot.ts"
+                    },
+                    {
+                        "key": "jwt_usage",
+                        "file": "routes/verify.ts"
+                    }
+                ]
+            }
+        ]
+    }
+}
