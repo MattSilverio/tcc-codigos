@@ -1,0 +1,35 @@
+{
+  "scanner": "semgrep",
+  "counts": {
+    "raw": 41,
+    "llm": 19,
+    "codebert": null
+  },
+  "categories": {
+    "raw": {
+      "SQL injection": 6,
+      "Other": 19,
+      "Secrets": 3,
+      "JWT": 4,
+      "Prototype pollution": 1,
+      "XSS": 8
+    },
+    "llm": {
+      "Other": 7,
+      "SQL injection": 5,
+      "Secrets": 2,
+      "Prototype pollution": 1,
+      "XSS": 3,
+      "JWT": 1
+    }
+  },
+  "timings_sec": {
+    "total": 347.246
+  },
+  "llm": {
+    "model": "qwen2.5:3b",
+    "backend": "ollama",
+    "batch_size": 3,
+    "limit": 60
+  }
+}

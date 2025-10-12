@@ -1,0 +1,10 @@
+{
+  "timestamp": "20251012_043845",
+  "target": "data\\juice-shop-source",
+  "facts": "runs\\20251012_043845\\fatos.json",
+  "facts_filtered_codebert": null,
+  "facts_filtered_llm": "runs\\20251012_043845\\fatos_filtrados_llm.json",
+  "report_md": "runs\\20251012_043845\\REPORT.md",
+  "report_json": "runs\\20251012_043845\\analysis.json",
+  "metrics": "runs\\20251012_043845\\metrics.json"
+}

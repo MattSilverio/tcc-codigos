@@ -1,0 +1,467 @@
+{
+  "scanner": "semgrep",
+  "security_evidence": [
+    {
+      "key": "semgrep:javascript.lang.security.audit.detect-non-literal-regexp.detect-non-literal-regexp",
+      "file": "data\\react-main\\compiler\\packages\\babel-plugin-react-compiler\\src\\Entrypoint\\Program.ts",
+      "line": 1012,
+      "text": "RegExp() called with a `hookPattern` function argument, this might allow an attacker to cause a Regular Expression Denial-of-Service (ReDoS) within your application as RegExP blocks the main thread. For this reason, it is recommended to use hardcoded regexes instead. If your regex is run on user-controlled input, consider performing input validation or use a regex checking/sanitization library such as https://www.npmjs.com/package/recheck to verify that the regex does not appear vulnerable to ReDoS."
+    },
+    {
+      "key": "semgrep:javascript.lang.security.audit.detect-non-literal-regexp.detect-non-literal-regexp",
+      "file": "data\\react-main\\compiler\\packages\\babel-plugin-react-compiler\\src\\Entrypoint\\Suppression.ts",
+      "line": 94,
+      "text": "RegExp() called with a `ruleNames` function argument, this might allow an attacker to cause a Regular Expression Denial-of-Service (ReDoS) within your application as RegExP blocks the main thread. For this reason, it is recommended to use hardcoded regexes instead. If your regex is run on user-controlled input, consider performing input validation or use a regex checking/sanitization library such as https://www.npmjs.com/package/recheck to verify that the regex does not appear vulnerable to ReDoS."
+    },
+    {
+      "key": "semgrep:javascript.lang.security.audit.path-traversal.path-join-resolve-traversal.path-join-resolve-traversal",
+      "file": "data\\react-main\\compiler\\packages\\snap\\src\\fixture-utils.ts",
+      "line": 128,
+      "text": "Detected possible user input going into a `path.join` or `path.resolve` function. This could possibly lead to a path traversal vulnerability, where the attacker can access arbitrary files stored in the file system. Instead, be sure to sanitize or validate user input first."
+    },
+    [
+      {
+        "key": "semgrep:javascript.lang.security.detect-child-process.detect-child-process",
+        "file": "data\\react-main\\compiler\\scripts\\release\\shared\\utils.js",
+        "line": 13,
+        "text": "Detected calls to child_process from a function argument `command`. This could lead to a command injection if the input is user controllable. Try to avoid calls to child_process, and if it is needed ensure user input is correctly sanitized or sandboxed."
+      },
+      {
+        "key": "semgrep:javascript.lang.security.detect-child-process.detect-child-process",
+        "file": "data\\react-main\\compiler\\scripts\\release\\shared\\utils.js",
+        "line": 23,
+        "text": "Detected calls to child_process from a function argument `command`. This could lead to a command injection if the input is user controllable. Try to avoid calls to child_process, and if it is needed ensure user input is correctly sanitized or sandboxed."
+      }
+    ],
+    {
+      "key": "semgrep:javascript.browser.security.insecure-document-method.insecure-document-method",
+      "file": "data\\react-main\\fixtures\\attribute-behavior\\src\\App.js",
+      "line": 359,
+      "text": "User controlled data in methods like `innerHTML`, `outerHTML` or `document.write` is an anti-pattern that can lead to XSS vulnerabilities"
+    },
+    {
+      "key": "semgrep:javascript.browser.security.insecure-document-method.insecure-document-method",
+      "file": "data\\react-main\\fixtures\\attribute-behavior\\src\\App.js",
+      "line": 360,
+      "text": "User controlled data in methods like `innerHTML`, `outerHTML` or `document.write` is an anti-pattern that can lead to XSS vulnerabilities"
+    },
+    {
+      "key": "semgrep:javascript.browser.security.insecure-document-method.insecure-document-method",
+      "file": "data\\react-main\\fixtures\\attribute-behavior\\src\\App.js",
+      "line": 361,
+      "text": "User controlled data in methods like `innerHTML`, `outerHTML` or `document.write` is an anti-pattern that can lead to XSS vulnerabilities"
+    },
+    {
+      "key": "semgrep:html.security.plaintext-http-link.plaintext-http-link",
+      "file": "data\\react-main\\fixtures\\devtools\\regression\\14.9.html",
+      "line": 27,
+      "text": "This link points to a plaintext HTTP URL. Prefer an encrypted HTTPS URL if possible."
+    },
+    {
+      "key": "semgrep:javascript.browser.security.insecure-document-method.insecure-document-method",
+      "file": "data\\react-main\\fixtures\\devtools\\regression\\15.0.html",
+      "line": 14,
+      "text": "User controlled data in methods like `innerHTML`, `outerHTML` or `document.write` is an anti-pattern that can lead to XSS vulnerabilities"
+    },
+    {
+      "key": "semgrep:html.security.audit.missing-integrity.missing-integrity",
+      "file": "data\\react-main\\fixtures\\devtools\\regression\\15.2.html",
+      "line": 14,
+      "text": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files."
+    },
+    {
+      "key": "semgrep:html.security.audit.missing-integrity.missing-integrity",
+      "file": "data\\react-main\\fixtures\\devtools\\regression\\15.2.html",
+      "line": 18,
+      "text": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files."
+    },
+    {
+      "key": "semgrep:html.security.audit.missing-integrity.missing-integrity",
+      "file": "data\\react-main\\fixtures\\devtools\\regression\\15.3.html",
+      "line": 14,
+      "text": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files."
+    },
+    {
+      "key": "semgrep:html.security.audit.missing-integrity.missing-integrity",
+      "file": "data\\react-main\\fixtures\\devtools\\regression\\15.3.html",
+      "line": 18,
+      "text": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files."
+    },
+    {
+      "key": "semgrep:html.security.audit.missing-integrity.missing-integrity",
+      "file": "data\\react-main\\fixtures\\devtools\\regression\\15.4.html",
+      "line": 18,
+      "text": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files."
+    },
+    {
+      "key": "semgrep:html.security.audit.missing-integrity.missing-integrity",
+      "file": "data\\react-main\\fixtures\\devtools\\regression\\15.4.html",
+      "line": 15,
+      "text": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files."
+    },
+    {
+      "key": "semgrep:html.security.audit.missing-integrity.missing-integrity",
+      "file": "data\\react-main\\fixtures\\devtools\\regression\\15.3.html",
+      "line": 27,
+      "text": "This link points to a plaintext HTTP URL. Prefer an encrypted HTTPS URL if possible."
+    },
+    {
+      "key": "semgrep:html.security.audit.missing-integrity.missing-integrity",
+      "file": "data\\react-main\\fixtures\\devtools\\regression\\15.4.html",
+      "line": 14,
+      "text": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files."
+    },
+    {
+      "key": "semgrep:html.security.audit.missing-integrity.missing-integrity",
+      "file": "data\\react-main\\fixtures\\devtools\\regression\\15.4.html",
+      "line": 15,
+      "text": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files."
+    },
+    {
+      "key": "semgrep:html.security.audit.missing-integrity.missing-integrity",
+      "file": "data\\react-main\\fixtures\\devtools\\regression\\15.4.html",
+      "line": 18,
+      "text": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files."
+    },
+    {
+      "key": "semgrep:html.security.audit.missing-integrity.missing-integrity",
+      "file": "data\\react-main\\fixtures\\devtools\\regression\\15.6.html",
+      "line": 14,
+      "text": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files."
+    },
+    {
+      "key": "semgrep:html.security.audit.missing-integrity.missing-integrity",
+      "file": "data\\react-main\\fixtures\\devtools\\regression\\15.6.html",
+      "line": 27,
+      "text": "This link points to a plaintext HTTP URL. Prefer an encrypted HTTPS URL if possible."
+    },
+    {
+      "key": "semgrep:html.security.audit.missing-integrity.missing-integrity",
+      "file": "data\\react-main\\fixtures\\devtools\\regression\\16.0.html",
+      "line": 15,
+      "text": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files."
+    },
+    {
+      "key": "semgrep:html.security.audit.missing-integrity.missing-integrity",
+      "file": "data\\react-main\\fixtures\\devtools\\regression\\16.0.html",
+      "line": 18,
+      "text": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files."
+    },
+    {
+      "key": "semgrep:html.security.audit.missing-integrity.missing-integrity",
+      "file": "data\\react-main\\fixtures\\devtools\\regression\\16.1.html",
+      "line": 14,
+      "text": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files."
+    },
+    {
+      "key": "semgrep:html.security.audit.missing-integrity.missing-integrity",
+      "file": "data\\react-main\\fixtures\\devtools\\regression\\16.1.html",
+      "line": 15,
+      "text": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files."
+    },
+    {
+      "key": "semgrep:html.security.audit.missing-integrity.missing-integrity",
+      "file": "data\\react-main\\fixtures\\devtools\\regression\\16.1.html",
+      "line": 18,
+      "text": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files."
+    },
+    {
+      "key": "semgrep:html.security.audit.missing-integrity.missing-integrity",
+      "file": "data\\react-main\\fixtures\\devtools\\regression\\16.2.html",
+      "line": 18,
+      "text": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files."
+    },
+    {
+      "key": "semgrep:html.security.audit.missing-integrity.missing-integrity",
+      "file": "data\\react-main\\fixtures\\devtools\\regression\\16.3.html",
+      "line": 15,
+      "text": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files."
+    },
+    {
+      "key": "semgrep:html.security.audit.missing-integrity.missing-integrity",
+      "file": "data\\react-main\\fixtures\\devtools\\regression\\16.3.html",
+      "line": 18,
+      "text": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files."
+    },
+    {
+      "key": "semgrep:html.security.plaintext-http-link.plaintext-http-link",
+      "file": "data\\react-main\\fixtures\\devtools\\regression\\16.2.html",
+      "line": 27,
+      "text": "This link points to a plaintext HTTP URL. Prefer an encrypted HTTPS URL if possible."
+    },
+    {
+      "key": "semgrep:html.security.audit.missing-integrity.missing-integrity",
+      "file": "data\\react-main\\fixtures\\devtools\\regression\\16.4.html",
+      "line": 14,
+      "text": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files."
+    },
+    {
+      "key": "semgrep:html.security.audit.missing-integrity.missing-integrity",
+      "file": "data\\react-main\\fixtures\\devtools\\regression\\16.4.html",
+      "line": 18,
+      "text": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files."
+    },
+    {
+      "key": "semgrep:html.security.audit.missing-integrity.missing-integrity",
+      "file": "data\\react-main\\fixtures\\devtools\\regression\\16.5.html",
+      "line": 14,
+      "text": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files."
+    },
+    [
+      {
+        "key": "semgrep:html.security.plaintext-http-link.plaintext-http-link",
+        "file": "data\\react-main\\fixtures\\devtools\\regression\\16.6.html",
+        "line": 30,
+        "text": "This link points to a plaintext HTTP URL. Prefer an encrypted HTTPS URL if possible."
+      }
+    ],
+    {
+      "key": "semgrep:html.security.audit.missing-integrity.missing-integrity",
+      "file": "data\\react-main\\fixtures\\devtools\\regression\\16.7.html",
+      "line": 21,
+      "text": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files."
+    },
+    {
+      "key": "semgrep:html.security.audit.missing-integrity.missing-integrity",
+      "file": "data\\react-main\\fixtures\\devtools\\regression\\16.7.html",
+      "line": 15,
+      "text": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files."
+    },
+    {
+      "key": "semgrep:html.security.audit.missing-integrity.missing-integrity",
+      "file": "data\\react-main\\fixtures\\devtools\\regression\\16.7.html",
+      "line": 18,
+      "text": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files."
+    },
+    {
+      "key": "semgrep:html.security.audit.missing-integrity.missing-integrity",
+      "file": "data\\react-main\\fixtures\\devtools\\regression\\16.7.html",
+      "line": 17,
+      "text": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files."
+    },
+    {
+      "key": "semgrep:html.security.audit.missing-integrity.missing-integrity",
+      "file": "data\\react-main\\fixtures\\devtools\\regression\\16.7.html",
+      "line": 14,
+      "text": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files."
+    },
+    {
+      "key": "semgrep:html.security.audit.missing-integrity.missing-integrity",
+      "file": "data\\react-main\\fixtures\\devtools\\regression\\canary.html",
+      "line": 14,
+      "text": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files."
+    },
+    {
+      "key": "semgrep:html.security.audit.missing-integrity.missing-integrity",
+      "file": "data\\react-main\\fixtures\\devtools\\regression\\canary.html",
+      "line": 15,
+      "text": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files."
+    },
+    {
+      "key": "semgrep:html.security.audit.missing-integrity.missing-integrity",
+      "file": "data\\react-main\\fixtures\\devtools\\regression\\canary.html",
+      "line": 16,
+      "text": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files."
+    },
+    {
+      "key": "semgrep:html.security.audit.missing-integrity.missing-integrity",
+      "file": "data\\react-main\\fixtures\\devtools\\regression\\canary.html",
+      "line": 17,
+      "text": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files."
+    },
+    {
+      "key": "semgrep:html.security.audit.missing-integrity.missing-integrity",
+      "file": "data\\react-main\\fixtures\\devtools\\regression\\canary.html",
+      "line": 18,
+      "text": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files."
+    },
+    {
+      "key": "semgrep:html.security.plaintext-http-link.plaintext-http-link",
+      "file": "data\\react-main\\fixtures\\devtools\\regression\\16.7.html",
+      "line": 30,
+      "text": "This link points to a plaintext HTTP URL. Prefer an encrypted HTTPS URL if possible."
+    },
+    {
+      "key": "semgrep:problem-based-packs.insecure-transport.js-node.using-http-server.using-http-server",
+      "file": "data\\react-main\\fixtures\\devtools\\scheduling-profiler\\run.js",
+      "line": 71,
+      "text": "Checks for any usage of http servers instead of https servers. Encourages the usage of https protocol instead of http, which does not have TLS and is therefore unencrypted. Using http can lead to man-in-the-middle attacks in which the attacker is able to read sensitive information."
+    },
+    {
+      "key": "semgrep:problem-based-packs.insecure-transport.js-node.using-http-server.using-http-server",
+      "file": "data\\react-main\\fixtures\\devtools\\scheduling-profiler\\run.js",
+      "line": 11,
+      "text": "Checks for any usage of http servers instead of https servers. Encourages the usage of https protocol instead of http, which does not have TLS and is therefore unencrypted. Using http can lead to man-in-the-middle attacks in which the attacker is able to read sensitive information."
+    },
+    {
+      "key": "semgrep:javascript.lang.security.audit.path-traversal.path-join-resolve-traversal.path-join-resolve-traversal",
+      "file": "data\\react-main\\fixtures\\devtools\\scheduling-profiler\\run.js",
+      "line": 51,
+      "text": "Detected possible user input going into a `path.join` or `path.resolve` function. This could possibly lead to a path traversal vulnerability, where the attacker can access arbitrary files stored in the file system. Instead, be sure to sanitize or validate user input first."
+    },
+    {
+      "key": "semgrep:javascript.lang.security.audit.detect-non-literal-regexp.detect-non-literal-regexp",
+      "file": "data\\react-main\\fixtures\\dom\\public\\renderer.js",
+      "line": 41,
+      "text": "RegExp() called with a `key` function argument, this might allow an attacker to cause a Regular Expression Denial-of-Service (ReDoS) within your application as RegExP blocks the main thread. For this reason, it is recommended to use hardcoded regexes instead. If your regex is run on user-controlled input, consider performing input validation or use a regex checking/sanitization library such as https://www.npmjs.com/package/recheck to verify that the regex does not appear vulnerable to ReDoS."
+    },
+    {
+      "key": "semgrep:javascript.browser.security.insecure-document-method.insecure-document-method",
+      "file": "data\\react-main\\fixtures\\dom\\public\\renderer.js",
+      "line": 56,
+      "text": "User controlled data in methods like `innerHTML`, `outerHTML` or `document.write` is an anti-pattern that can lead to XSS vulnerabilities"
+    },
+    {
+      "key": "semgrep:javascript.browser.security.insecure-document-method.insecure-document-method",
+      "file": "data\\react-main\\fixtures\\dom\\public\\renderer.js",
+      "line": 88,
+      "text": "User controlled data in methods like `innerHTML`, `outerHTML` or `document.write` is an anti-pattern that can lead to XSS vulnerabilities"
+    },
+    {
+      "key": "semgrep:javascript.browser.security.insecure-document-method.insecure-document-method",
+      "file": "data\\react-main\\fixtures\\dom\\public\\renderer.js",
+      "line": 123,
+      "text": "User controlled data in methods like `innerHTML`, `outerHTML` or `document.write` is an anti-pattern that can lead to XSS vulnerabilities"
+    },
+    {
+      "key": "semgrep:html.security.audit.missing-integrity.missing-integrity",
+      "file": "data\\react-main\\fixtures\\fiber-debugger\\public\\index.html",
+      "line": 7,
+      "text": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files."
+    },
+    {
+      "key": "semgrep:javascript.express.security.audit.express-check-csurf-middleware-usage.express-check-csurf-middleware-usage",
+      "file": "data\\react-main\\fixtures\\flight-esm\\server\\region.js",
+      "line": 16,
+      "text": "A CSRF middleware was not detected in your express application. Ensure you are either using one such as `csurf` or `csrf` (see rule references) and/or you are properly doing CSRF validation in your routes with a token or cookies."
+    },
+    {
+      "key": "semgrep:problem-based-packs.insecure-transport.js-node.using-http-server.using-http-server",
+      "file": "data\\react-main\\fixtures\\flight-esm\\server\\global.js",
+      "line": 26,
+      "text": "Checks for any usage of http servers instead of https servers. Encourages the usage of https protocol instead of http, which does not have TLS and is therefore unencrypted. Using http can lead to man-in-the-middle attacks in which the attacker is able to read sensitive information."
+    },
+    {
+      "key": "semgrep:javascript.express.security.audit.xss-direct-response-write.direct-response-write",
+      "file": "data\\react-main\\fixtures\\flight-esm\\server\\region.js",
+      "line": 192,
+      "text": "Detected directly writing to a Response object from user-defined input. This bypasses any HTML escaping and may expose your application to a Cross-Site-scripting (XSS) vulnerability. Instead, use 'resp.render()' to render safely escaped HTML."
+    },
+    {
+      "key": "semgrep:javascript.express.security.audit.xss.direct-response-write.direct-response-write",
+      "file": "data\\react-main\\fixtures\\flight\\server\\region.js",
+      "line": 345,
+      "text": "Detected directly writing to a Response object from user-defined input. This bypasses any HTML escaping and may expose your application to a Cross-Site-scripting (XSS) vulnerability. Instead, use 'resp.render()' to render safely escaped HTML."
+    },
+    {
+      "key": "semgrep:javascript.lang.security.audit.path-traversal.path-join-resolve-traversal.path-join-resolve-traversal",
+      "file": "data\\react-main\\fixtures\\flight\\server\\global.js",
+      "line": 141,
+      "text": "Detected possible user input going into a `path.join` or `path.resolve` function. This could possibly lead to a path traversal vulnerability, where the attacker can access arbitrary files stored in the file system. Instead, be sure to sanitize or validate user input first."
+    },
+    {
+      "key": "semgrep:javascript.lang.security.audit.path-traversal.path-join-resolve-traversal.path-join-resolve-traversal",
+      "file": "data\\react-main\\fixtures\\flight\\server\\global.js",
+      "line": 150,
+      "text": "Detected possible user input going into a `path.join` or `path.resolve` function. This could possibly lead to a path traversal vulnerability, where the attacker can access arbitrary files stored in the file system. Instead, be sure to sanitize or validate user input first."
+    },
+    {
+      "key": "semgrep:javascript.express.security.audit.xss.direct-response-write.direct-response-write",
+      "file": "data\\react-main\\fixtures\\flight\\server\\region.js",
+      "line": 345,
+      "text": "Detected directly writing to a Response object from user-defined input. This bypasses any HTML escaping and may expose your application to a Cross-Site-scripting (XSS) vulnerability. Instead, use 'resp.render()' to render safely escaped HTML."
+    },
+    [
+      {
+        "key": "semgrep:javascript.lang.security.audit.path-traversal.path-join-resolve-traversal.path-join-resolve-traversal",
+        "file": "data\\react-main\\fixtures\\packaging\\build-all.js",
+        "line": 6,
+        "text": "Detected possible user input going into a `path.join` or `path.resolve` function. This could possibly lead to a path traversal vulnerability, where the attacker can access arbitrary files stored in the file system. Instead, be sure to sanitize or validate user input first."
+      },
+      {
+        "key": "semgrep:javascript.lang.security.audit.path-traversal.path-join-resolve-traversal.path-join-resolve-traversal",
+        "file": "data\\react-main\\fixtures\\packaging\\build-all.js",
+        "line": 29,
+        "text": "Detected possible user input going into a `path.join` or `path.resolve` function. This could possibly lead to a path traversal vulnerability, where the attacker can access arbitrary files stored in the file system. Instead, be sure to sanitize or validate user input first."
+      },
+      {
+        "key": "semgrep:javascript.lang.security.audit.path-traversal.path-join-resolve-traversal.path-join-resolve-traversal",
+        "file": "data\\react-main\\fixtures\\packaging\\build-all.js",
+        "line": 34,
+        "text": "Detected possible user input going into a `path.join` or `path.resolve` function. This could possibly lead to a path traversal vulnerability, where the attacker can access arbitrary files stored in the file system. Instead, be sure to sanitize or validate user input first."
+      },
+      {
+        "key": "semgrep:html.security.audit.missing-integrity.missing-integrity",
+        "file": "data\\react-main\\fixtures\\packaging\\requirejs\\dev.html",
+        "line": 3,
+        "text": "This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 'integrity' attribute for all externally hosted files."
+      }
+    ],
+    {
+      "key": "semgrep:javascript.express.security.audit.express-check-csurf-middleware-usage.express-check-csurf-middleware-usage",
+      "file": "data\\react-main\\fixtures\\ssr2\\server\\server.js",
+      "line": 26,
+      "text": "A CSRF middleware was not detected in your express application. Ensure you are either using one such as `csurf` or `csrf` (see rule references) and/or you are properly doing CSRF validation in your routes with a token or cookies."
+    },
+    {
+      "key": "semgrep:javascript.express.security.audit.express-check-csurf-middleware-usage.express-check-csurf-middleware-usage",
+      "file": "data\\react-main\\fixtures\\ssr\\server\\index.js",
+      "line": 13,
+      "text": "A CSRF middleware was not detected in your express application. Ensure you are either using one such as `csurf` or `csrf` (see rule references) and/or you are properly doing CSRF validation in your routes with a token or cookies."
+    },
+    {
+      "key": "semgrep:javascript.express.security.audit.express-check-csurf-middleware-usage.express-check-csurf-middleware-usage",
+      "file": "data\\react-main\\fixtures\\view-transition\\server\\index.js",
+      "line": 13,
+      "text": "A CSRF middleware was not detected in your express application. Ensure you are either using one such as `csurf` or `csrf` (see rule references) and/or you are properly doing CSRF validation in your routes with a token or cookies."
+    },
+    {
+      "key": "semgrep:javascript.lang.security.audit.unsafe-formatstring.unsafe-formatstring",
+      "file": "data\\react-main\\packages\\react-client\\src\\ReactFlightPerformanceTrack.js",
+      "line": 130,
+      "text": "Detected string concatenation with a non-literal variable in a util.format / console.log function. If an attacker injects a format specifier in the string, it will forge the log message. Try to use constant values for the format string."
+    },
+    {
+      "key": "semgrep:javascript.lang.security.audit.unsafe-formatstring.unsafe-formatstring",
+      "file": "data\\react-main\\packages\\react-client\\src\\ReactFlightPerformanceTrack.js",
+      "line": 240,
+      "text": "Detected string concatenation with a non-literal variable in a util.format / console.log function. If an attacker injects a format specifier in the string, it will forge the log message. Try to use constant values for the format string."
+    },
+    {
+      "key": "semgrep:generic.secrets.security.detected-generic-secret.detected-generic-secret",
+      "file": "data\\react-main\\packages\\react-client\\src\\__tests__\\ReactFlight-test.js",
+      "line": 2068,
+      "text": "Generic Secret detected"
+    },
+    {
+      "key": "semgrep:javascript.lang.security.audit.unsafe-formatstring.unsafe-formatstring",
+      "file": "data\\react-main\\packages\\react-devtools-core\\src\\standalone.js",
+      "line": 88,
+      "text": "Detected string concatenation with a non-literal variable in a util.format / console.log function. If an attacker injects a format specifier in the string, it will forge the log message. Try to use constant values for the format string."
+    },
+    {
+      "key": "semgrep:javascript.browser.security.insecure-document-method.insecure-document-method",
+      "file": "data\\react-main\\packages\\react-devtools-core\\src\\standalone.js",
+      "line": 173,
+      "text": "User controlled data in methods like `innerHTML`, `outerHTML` or `document.write` is an anti-pattern that can lead to XSS vulnerabilities"
+    },
+    {
+      "key": "semgrep:javascript.browser.security.insecure-document-method.insecure-document-method",
+      "file": "data\\react-main\\packages\\react-devtools-core\\src\\standalone.js",
+      "line": 193,
+      "text": "User controlled data in methods like `innerHTML`, `outerHTML` or `document.write` is an anti-pattern that can lead to XSS vulnerabilities"
+    },
+    {
+      "key": "semgrep:javascript.lang.security.audit.path-traversal.path-join-resolve-traversal.path-join-resolve-traversal",
+      "file": "data\\react-main\\packages\\react-devtools-extensions\\build.js",
+      "line": 56,
+      "text": "Detected possible user input going into a `path.join` or `path.resolve` function. This could possibly lead to a path traversal vulnerability, where the attacker can access arbitrary files stored in the file system. Instead, be sure to sanitize or validate user input first."
+    },
+    {
+      "key": "semgrep:javascript.lang.security.audit.path-traversal.path-join-resolve-traversal.path-join-resolve-traversal",
+      "file": "data\\react-main\\packages\\react-devtools-extensions\\build.js",
+      "line": 57,
+      "text": "Detected possible user input going into a `path.join` or `path.resolve` function. This could possibly lead to a path traversal vulnerability, where the attacker can access arbitrary files stored in the file system. Instead, be sure to sanitize or validate user input first."
+    }
+  ]
+}

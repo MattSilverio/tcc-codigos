@@ -1,0 +1,2410 @@
+{
+  "root": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source",
+  "endpoints": [
+    {
+      "method": "OPTIONS",
+      "path": "*",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/file-upload",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/profile/image/file",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/profile/image/url",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/rest/memories",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/Users",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/Products",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/Products/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/Products/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/Challenges",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/Complaints",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/Complaints",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/Recycles",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/Recycles",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/Recycles/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/Recycles/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/Recycles/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/SecurityQuestions",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/SecurityAnswers",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/Feedbacks",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/Feedbacks",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/Feedbacks",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/Users",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/Users",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/Users",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/Users",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/BasketItems/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/BasketItems",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/Quantitys/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/Quantitys",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/Feedbacks/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/Cards",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/Cards",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/Cards/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/Cards/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/Cards/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/PrivacyRequests",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/PrivacyRequests",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/Addresss",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/Addresss",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/Addresss/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/Addresss/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/Addresss/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/Deliverys",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/Deliverys/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/rest/2fa/verify",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/rest/2fa/status",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/rest/2fa/setup",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/rest/2fa/disable",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/rest/user/login",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/rest/user/change-password",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/rest/user/reset-password",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/rest/user/security-question",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/rest/user/whoami",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/rest/user/authentication-details",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/rest/products/search",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/rest/basket/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/rest/basket/:id/checkout",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "PUT",
+      "path": "/rest/basket/:id/coupon/:coupon",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/rest/admin/application-version",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/rest/admin/application-configuration",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/rest/repeat-notification",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/rest/continue-code",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/rest/continue-code-findIt",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/rest/continue-code-fixIt",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "PUT",
+      "path": "/rest/continue-code-findIt/apply/:continueCode",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "PUT",
+      "path": "/rest/continue-code-fixIt/apply/:continueCode",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "PUT",
+      "path": "/rest/continue-code/apply/:continueCode",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/rest/captcha",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/rest/image-captcha",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/rest/track-order/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/rest/country-mapping",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/rest/saveLoginIp",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/rest/user/data-export",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/rest/user/data-export",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/rest/languages",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/rest/order-history",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/rest/order-history/orders",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "PUT",
+      "path": "/rest/order-history/:id/delivery-status",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/rest/wallet/balance",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "PUT",
+      "path": "/rest/wallet/balance",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/rest/deluxe-membership",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/rest/deluxe-membership",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/rest/memories",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/rest/chatbot/status",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/rest/chatbot/respond",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/rest/products/:id/reviews",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "PUT",
+      "path": "/rest/products/:id/reviews",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "PATCH",
+      "path": "/rest/products/reviews",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/rest/products/reviews",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/rest/web3/submitKey",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/rest/web3/nftUnlocked",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/rest/web3/nftMintListen",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/rest/web3/walletNFTVerify",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/rest/web3/walletExploitAddress",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/b2b/v2/orders",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/the/devs/are/so/funny/they/hid/an/easter/egg/within/the/easter/egg",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/this/page/is/hidden/behind/an/incredibly/high/paywall/that/could/only/be/unlocked/by/sending/1btc/to/us",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/we/may/also/instruct/you/to/refuse/all/reasonably/necessary/responsibility",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/redirect",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/promotion",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/video",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/profile",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/profile",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/snippets/:challenge",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/snippets/verdict",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/snippets/fixes/:key",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/snippets/fixes",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/metrics",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\routes\\dataErasure.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\routes\\dataErasure.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/Users",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_1.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/Products",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_1.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/Products/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_1.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/Challenges",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_1.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/Complaints",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_1.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/Complaints",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_1.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/Recycles",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_1.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/Recycles",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_1.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/Recycles/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_1.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/Recycles/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_1.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/Recycles/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_1.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/SecurityQuestions",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_1.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/SecurityAnswers",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_1.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/BasketItems/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_1.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/BasketItems",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_1.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/Quantitys/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_1.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/Quantitys",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_1.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/Feedbacks/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_1.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/Cards",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_1.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/Cards",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_1.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/Cards/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_1.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/Cards/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_1.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/Cards/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_1.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/PrivacyRequests",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_1.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/PrivacyRequests",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_1.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/Addresss",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_1.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/Addresss",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_1.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/Addresss/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_1.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/Addresss/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_1.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/Addresss/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_1.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/Deliverys",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_1.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/Deliverys/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_1.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/Users",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_2.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/Challenges",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_2.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/Complaints",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_2.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/Complaints",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_2.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/Recycles",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_2.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/Recycles",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_2.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/Recycles/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_2.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/Recycles/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_2.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/Recycles/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_2.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/SecurityQuestions",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_2.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/SecurityAnswers",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_2.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/BasketItems/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_2.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/BasketItems",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_2.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/Quantitys/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_2.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/Quantitys",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_2.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/Feedbacks/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_2.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/Cards",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_2.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/Cards",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_2.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/Cards/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_2.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/Cards/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_2.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/Cards/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_2.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/PrivacyRequests",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_2.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/PrivacyRequests",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_2.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/Addresss",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_2.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/Addresss",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_2.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/Addresss/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_2.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/Addresss/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_2.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/Addresss/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_2.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/Deliverys",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_2.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/Deliverys/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_2.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/Users",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_3_correct.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/Products",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_3_correct.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/Products/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_3_correct.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/Products/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_3_correct.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/Challenges",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_3_correct.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/Complaints",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_3_correct.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/Complaints",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_3_correct.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/Recycles",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_3_correct.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/Recycles",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_3_correct.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/Recycles/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_3_correct.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/Recycles/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_3_correct.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/Recycles/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_3_correct.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/SecurityQuestions",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_3_correct.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/SecurityAnswers",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_3_correct.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/BasketItems/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_3_correct.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/BasketItems",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_3_correct.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/Quantitys/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_3_correct.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/Quantitys",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_3_correct.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/Feedbacks/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_3_correct.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/Cards",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_3_correct.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/Cards",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_3_correct.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/Cards/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_3_correct.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/Cards/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_3_correct.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/Cards/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_3_correct.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/PrivacyRequests",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_3_correct.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/PrivacyRequests",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_3_correct.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/Addresss",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_3_correct.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/Addresss",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_3_correct.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/Addresss/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_3_correct.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/Addresss/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_3_correct.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/Addresss/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_3_correct.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/Deliverys",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_3_correct.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/Deliverys/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_3_correct.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/Users",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_4.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/Products",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_4.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/Products/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_4.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/Products/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_4.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/Challenges",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_4.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/Complaints",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_4.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/Complaints",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_4.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/Recycles",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_4.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/Recycles",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_4.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/Recycles/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_4.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/Recycles/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_4.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/Recycles/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_4.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/SecurityQuestions",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_4.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/SecurityAnswers",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_4.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/BasketItems/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_4.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/BasketItems",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_4.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/Quantitys/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_4.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/Quantitys",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_4.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/Feedbacks/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_4.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/Cards",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_4.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/Cards",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_4.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/Cards/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_4.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/Cards/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_4.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/Cards/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_4.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/PrivacyRequests",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_4.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/PrivacyRequests",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_4.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "POST",
+      "path": "/api/Addresss",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_4.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/Addresss",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_4.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/Addresss/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_4.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/Addresss/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_4.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/Addresss/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_4.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/Deliverys",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_4.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/api/Deliverys/:id",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\changeProductChallenge_4.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/metrics",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\exposedMetricsChallenge_1.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/metrics",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\exposedMetricsChallenge_2.ts",
+      "framework": "express",
+      "language": "ts/js"
+    },
+    {
+      "method": "GET",
+      "path": "/metrics",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\exposedMetricsChallenge_3_correct.ts",
+      "framework": "express",
+      "language": "ts/js"
+    }
+  ],
+  "arch": {
+    "is_microservices": false,
+    "is_monolith": true,
+    "drivers": [
+      "express"
+    ],
+    "data_stores": [
+      "mongodb",
+      "redis"
+    ],
+    "infra_signals": []
+  },
+  "stride": {
+    "S": [],
+    "T": [
+      "Possível SQL Injection"
+    ],
+    "R": [],
+    "I": [
+      "Segredos em código",
+      "XSS via HTML cru/innerHTML"
+    ],
+    "D": [],
+    "E": []
+  },
+  "security_evidence": [
+    {
+      "key": "jwt_usage",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\package.json",
+      "line": 135,
+      "text": "\"express-jwt\": \"0.1.3\","
+    },
+    {
+      "key": "jwt_usage",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\package.json",
+      "line": 206,
+      "text": "\"@types/express-jwt\": \"^6.0.4\","
+    },
+    {
+      "key": "jwt_usage",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\server.ts",
+      "line": 346,
+      "text": "/* Checks on JWT in Authorization header */ // vuln-code-snippet hide-line"
+    },
+    {
+      "key": "sql_injection",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\datacreator.ts",
+      "line": 106,
+      "text": "logger.error(`Could not insert Challenge ${name}: ${utils.getErrorMessage(err)}`)"
+    },
+    {
+      "key": "sql_injection",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\datacreator.ts",
+      "line": 136,
+      "text": "logger.error(`Could not insert User ${key}: ${utils.getErrorMessage(err)}`)"
+    },
+    {
+      "key": "sql_injection",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\datacreator.ts",
+      "line": 170,
+      "text": "logger.error(`Could not insert Delivery Method: ${utils.getErrorMessage(err)}`)"
+    },
+    {
+      "key": "sql_injection",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\datacreator.ts",
+      "line": 211,
+      "text": "logger.error(`Could not perform soft delete for the user ${userId}: ${utils.getErrorMessage(err)}`)"
+    },
+    {
+      "key": "sql_injection",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\datacreator.ts",
+      "line": 217,
+      "text": "logger.error(`Could not perform soft delete for the product ${productId}: ${utils.getErrorMessage(err)}`)"
+    },
+    {
+      "key": "sql_injection",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\datacreator.ts",
+      "line": 329,
+      "text": "christmasChallengeProduct.deletedDate = '2014-12-27 00:00:00.000 +00:00'"
+    },
+    {
+      "key": "sql_injection",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\datacreator.ts",
+      "line": 337,
+      "text": "pastebinLeakChallengeProduct.deletedDate = '2019-02-1 00:00:00.000 +00:00'"
+    },
+    {
+      "key": "sql_injection",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\datacreator.ts",
+      "line": 361,
+      "text": "logger.error(`Could not insert Product ${product.name}: ${utils.getErrorMessage(err)}`)"
+    },
+    {
+      "key": "sql_injection",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\datacreator.ts",
+      "line": 398,
+      "text": "logger.error(`Could not insert Product Review ${text}: ${utils.getErrorMessage(err)}`)"
+    },
+    {
+      "key": "sql_injection",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\datacreator.ts",
+      "line": 431,
+      "text": "logger.error(`Could not insert Basket for UserId ${basket.UserId}: ${utils.getErrorMessage(err)}`)"
+    },
+    {
+      "key": "sql_injection",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\datacreator.ts",
+      "line": 484,
+      "text": "logger.error(`Could not insert BasketItem for BasketId ${basketItem.BasketId}: ${utils.getErrorMessage(err)}`)"
+    },
+    {
+      "key": "sql_injection",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\datacreator.ts",
+      "line": 518,
+      "text": "logger.error(`Could not insert Feedback ${authoredComment} mapped to UserId ${UserId}: ${utils.getErrorMessage(err)}`)"
+    },
+    {
+      "key": "sql_injection",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\datacreator.ts",
+      "line": 527,
+      "text": "logger.error(`Could not insert Complaint: ${utils.getErrorMessage(err)}`)"
+    },
+    {
+      "key": "sql_injection",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\datacreator.ts",
+      "line": 610,
+      "text": "logger.error(`Could not insert Recycling Model: ${utils.getErrorMessage(err)}`)"
+    },
+    {
+      "key": "sql_injection",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\datacreator.ts",
+      "line": 622,
+      "text": "logger.error(`Could not insert SecurityQuestion ${question}: ${utils.getErrorMessage(err)}`)"
+    },
+    {
+      "key": "sql_injection",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\datacreator.ts",
+      "line": 630,
+      "text": "logger.error(`Could not insert SecurityAnswer ${answer} mapped to UserId ${UserId}: ${utils.getErrorMessage(err)}`)"
+    },
+    {
+      "key": "sql_injection",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\datacreator.ts",
+      "line": 727,
+      "text": "logger.error(`Could not insert Order ${orderId}: ${utils.getErrorMessage(err)}`)"
+    },
+    {
+      "key": "jwt_usage",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\frontend\\package.json",
+      "line": 47,
+      "text": "\"jwt-decode\": \"^2.2.0\","
+    },
+    {
+      "key": "jwt_usage",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\frontend\\package.json",
+      "line": 73,
+      "text": "\"@types/jwt-decode\": \"^2.2.1\","
+    },
+    {
+      "key": "jwt_usage",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\lib\\insecurity.ts",
+      "line": 10,
+      "text": "import expressJwt from 'express-jwt'"
+    },
+    {
+      "key": "jwt_usage",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\lib\\insecurity.ts",
+      "line": 11,
+      "text": "import jwt from 'jsonwebtoken'"
+    },
+    {
+      "key": "jwt_usage",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\lib\\insecurity.ts",
+      "line": 22,
+      "text": "export const publicKey = fs ? fs.readFileSync('encryptionkeys/jwt.pub', 'utf8') : 'placeholder-public-key'"
+    },
+    {
+      "key": "jwt_usage",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\lib\\insecurity.ts",
+      "line": 56,
+      "text": "export const authorize = (user = {}) => jwt.sign(user, privateKey, { expiresIn: '6h', algorithm: 'RS256' })"
+    },
+    {
+      "key": "sql_injection",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\lib\\insecurity.ts",
+      "line": 153,
+      "text": "return hmac.update(email + roles.deluxe).digest('hex')"
+    },
+    {
+      "key": "jwt_usage",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\lib\\insecurity.ts",
+      "line": 191,
+      "text": "jwt.verify(token, publicKey, (err: Error | null, decoded: any) => {"
+    },
+    {
+      "key": "jwt_usage",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\routes\\chatbot.ts",
+      "line": 10,
+      "text": "import jwt, { type JwtPayload, type VerifyErrors } from 'jsonwebtoken'"
+    },
+    {
+      "key": "jwt_usage",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\routes\\chatbot.ts",
+      "line": 239,
+      "text": "jwt.verify(token, security.publicKey, (err: VerifyErrors | null, decoded: JwtPayload | string | undefined) => {"
+    },
+    {
+      "key": "secret",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\routes\\login.ts",
+      "line": 34,
+      "text": "models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt ..."
+    },
+    {
+      "key": "sql_injection",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\routes\\login.ts",
+      "line": 34,
+      "text": "models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt ..."
+    },
+    {
+      "key": "sql_injection",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\routes\\metrics.ts",
+      "line": 225,
+      "text": "logger.warn('Error during metrics update loop: + ' + utils.getErrorMessage(e))"
+    },
+    {
+      "key": "sql_injection",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\routes\\profileImageFileUpload.ts",
+      "line": 51,
+      "text": "await user.update({ profileImage: `assets/public/images/uploads/${loggedInUser.data.id}.${uploadedFileType.ext}` })"
+    },
+    {
+      "key": "sql_injection",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\routes\\profileImageUrlUpload.ts",
+      "line": 31,
+      "text": "await UserModel.findByPk(loggedInUser.data.id).then(async (user: UserModel | null) => { return await user?.update({ profileImage: `/assets/public/images/uplo..."
+    },
+    {
+      "key": "sql_injection",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\routes\\search.ts",
+      "line": 23,
+      "text": "models.sequelize.query(`SELECT * FROM Products WHERE ((name LIKE '%${criteria}%' OR description LIKE '%${criteria}%') AND deletedAt IS NULL) ORDER BY name`) ..."
+    },
+    {
+      "key": "jwt_usage",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\routes\\verify.ts",
+      "line": 8,
+      "text": "import jwt from 'jsonwebtoken'"
+    },
+    {
+      "key": "jwt_usage",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\routes\\verify.ts",
+      "line": 111,
+      "text": "const decoded = jws.decode(token) ? jwt.decode(token) : null"
+    },
+    {
+      "key": "jwt_usage",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\routes\\verify.ts",
+      "line": 117,
+      "text": "jwt.verify(token, security.publicKey, (err: jwt.VerifyErrors | null) => {"
+    },
+    {
+      "key": "jwt_usage",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\routes\\verify.ts",
+      "line": 241,
+      "text": "{ [Op.like]: '%express-jwt%' },"
+    },
+    {
+      "key": "sql_injection",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\routes\\vulnCodeFixes.ts",
+      "line": 82,
+      "text": "const selectedFixInfo = codingChallengeInfos?.fixes.find(({ id }: { id: number }) => id === selectedFix + 1)"
+    },
+    {
+      "key": "jwt_usage",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\frontend\\src\\app\\app.guard.ts",
+      "line": 7,
+      "text": "import * as jwtDecode from 'jwt-decode'"
+    },
+    {
+      "key": "xss_raw_html",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\frontend\\src\\hacking-instructor\\index.ts",
+      "line": 122,
+      "text": "textBox.innerHTML = snarkdown(hint.text)"
+    },
+    {
+      "key": "xss_raw_html",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\frontend\\src\\hacking-instructor\\index.ts",
+      "line": 138,
+      "text": "cancelButton.innerHTML = '<div>&times;</div>'"
+    },
+    {
+      "key": "jwt_usage",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\frontend\\src\\hacking-instructor\\helpers\\helpers.ts",
+      "line": 6,
+      "text": "import jwtDecode from 'jwt-decode'"
+    },
+    {
+      "key": "sql_injection",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\frontend\\src\\hacking-instructor\\helpers\\helpers.ts",
+      "line": 111,
+      "text": "console.warn(`Could not find Element with selector \"${elementSelector}\"`)"
+    },
+    {
+      "key": "xss_raw_html",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\frontend\\src\\hacking-instructor\\helpers\\helpers.ts",
+      "line": 127,
+      "text": "if (element && element.innerHTML === value) {"
+    },
+    {
+      "key": "xss_raw_html",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\frontend\\src\\assets\\private\\dat.gui.min.js",
+      "line": 1,
+      "text": "var dat=dat||{};dat.gui=dat.gui||{};dat.utils=dat.utils||{};dat.controllers=dat.controllers||{};dat.dom=dat.dom||{};dat.color=dat.color||{};dat.utils.css=fun..."
+    },
+    {
+      "key": "sql_injection",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\frontend\\src\\assets\\private\\dat.gui.min.js",
+      "line": 8,
+      "text": "a?\"auto\":\"none\",c.unselectable=a?\"on\":\"off\")},makeFullscreen:function(c,a,d){e.isUndefined(a)&&(a=!0);e.isUndefined(d)&&(d=!0);c.style.position=\"absolute\";a&..."
+    },
+    {
+      "key": "xss_raw_html",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\frontend\\src\\assets\\private\\dat.gui.min.js",
+      "line": 13,
+      "text": "dat.controllers.OptionController=function(e,a,b){var d=function(f,c,e){d.superclass.call(this,f,c);var k=this;this.__select=document.createElement(\"select\");..."
+    },
+    {
+      "key": "xss_raw_html",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\frontend\\src\\assets\\private\\dat.gui.min.js",
+      "line": 23,
+      "text": "dat.controllers.FunctionController=function(e,a,b){var d=function(b,c,e){d.superclass.call(this,b,c);var k=this;this.__button=document.createElement(\"div\");t..."
+    },
+    {
+      "key": "xss_raw_html",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\frontend\\src\\assets\\private\\dat.gui.min.js",
+      "line": 33,
+      "text": "dat.GUI=dat.gui.GUI=function(e,a,b,d,f,c,p,k,l,q,n,r,y,g,h){function t(a,c,b,e){if(void 0===c[b])throw Error(\"Object \"+c+' has no property \"'+b+'\"');e.color?..."
+    },
+    {
+      "key": "xss_raw_html",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\frontend\\src\\assets\\private\\dat.gui.min.js",
+      "line": 35,
+      "text": "{before:b.__li.nextElementSibling,factoryArgs:[d]})},name:function(a){b.__li.firstElementChild.firstElementChild.innerHTML=a;return b},listen:function(){b.__..."
+    },
+    {
+      "key": "xss_raw_html",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\frontend\\src\\assets\\private\\dat.gui.min.js",
+      "line": 39,
+      "text": "a.__ul.firstChild);g.addClass(b,\"save-row\");var d=document.createElement(\"span\");d.innerHTML=\"&nbsp;\";g.addClass(d,\"button gears\");var c=document.createEleme..."
+    },
+    {
+      "key": "xss_raw_html",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\frontend\\src\\assets\\private\\dat.gui.min.js",
+      "line": 40,
+      "text": "a.load.remembered?h.each(a.load.remembered,function(b,d){E(a,d,d==a.preset)}):E(a,z,!1);g.bind(q,\"change\",function(){for(var b=0;b<a.__preset_select.length;b..."
+    },
+    {
+      "key": "sql_injection",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\frontend\\src\\assets\\private\\dat.gui.min.js",
+      "line": 40,
+      "text": "a.load.remembered?h.each(a.load.remembered,function(b,d){E(a,d,d==a.preset)}):E(a,z,!1);g.bind(q,\"change\",function(){for(var b=0;b<a.__preset_select.length;b..."
+    },
+    {
+      "key": "xss_raw_html",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\frontend\\src\\assets\\private\\dat.gui.min.js",
+      "line": 41,
+      "text": "localStorage.getItem(document.location.href+\".isLocal\")&&b.setAttribute(\"checked\",\"checked\");var k=function(){n.style.display=a.useLocalStorage?\"block\":\"none..."
+    },
+    {
+      "key": "sql_injection",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\frontend\\src\\assets\\private\\dat.gui.min.js",
+      "line": 43,
+      "text": "\"mouseup\",c)}a.__resize_handle=document.createElement(\"div\");h.extend(a.__resize_handle.style,{width:\"6px\",marginLeft:\"-3px\",height:\"200px\",cursor:\"ew-resize..."
+    },
+    {
+      "key": "xss_raw_html",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\frontend\\src\\assets\\private\\dat.gui.min.js",
+      "line": 44,
+      "text": "function B(a,b){var d={};h.each(a.__rememberedObjects,function(c,e){var f={};h.each(a.__rememberedObjectIndecesToControllers[e],function(a,d){f[d]=b?a.initia..."
+    },
+    {
+      "key": "sql_injection",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\frontend\\src\\assets\\private\\dat.gui.min.js",
+      "line": 44,
+      "text": "function B(a,b){var d={};h.each(a.__rememberedObjects,function(c,e){var f={};h.each(a.__rememberedObjectIndecesToControllers[e],function(a,d){f[d]=b?a.initia..."
+    },
+    {
+      "key": "sql_injection",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\frontend\\src\\assets\\private\\dat.gui.min.js",
+      "line": 45,
+      "text": "r(function(){G(a)});h.each(a,function(a){a.updateDisplay()})}e.inject(b);var z=\"Default\",w;try{w=\"localStorage\"in window&&null!==window.localStorage}catch(M)..."
+    },
+    {
+      "key": "sql_injection",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\frontend\\src\\assets\\private\\dat.gui.min.js",
+      "line": 47,
+      "text": "(a.scrollable=!0);var e=w&&\"true\"===localStorage.getItem(document.location.href+\".isLocal\");Object.defineProperties(this,{parent:{get:function(){return a.par..."
+    },
+    {
+      "key": "xss_raw_html",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\frontend\\src\\assets\\private\\dat.gui.min.js",
+      "line": 48,
+      "text": "b);c.revert()}},width:{get:function(){return a.width},set:function(b){a.width=b;F(c,b)}},name:{get:function(){return a.name},set:function(b){a.name=b;q&&(q.i..."
+    },
+    {
+      "key": "xss_raw_html",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\frontend\\src\\assets\\private\\dat.gui.min.js",
+      "line": 49,
+      "text": "((e=a)?g.bind(window,\"unload\",b):g.unbind(window,\"unload\",b),localStorage.setItem(document.location.href+\".isLocal\",a))}}});if(h.isUndefined(a.parent)){a.clo..."
+    },
+    {
+      "key": "sql_injection",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\frontend\\src\\assets\\private\\dat.gui.min.js",
+      "line": 49,
+      "text": "((e=a)?g.bind(window,\"unload\",b):g.unbind(window,\"unload\",b),localStorage.setItem(document.location.href+\".isLocal\",a))}}});if(h.isUndefined(a.parent)){a.clo..."
+    },
+    {
+      "key": "xss_raw_html",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\frontend\\src\\assets\\private\\dat.gui.min.js",
+      "line": 55,
+      "text": "b-20+\"px\"):(g.removeClass(a.domElement,m.CLASS_TOO_TALL),a.__ul.style.height=\"auto\")}a.__resize_handle&&h.defer(function(){a.__resize_handle.style.height=a._..."
+    },
+    {
+      "key": "sql_injection",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\frontend\\src\\assets\\private\\dat.gui.min.js",
+      "line": 59,
+      "text": "\".dg {\\n  /** Clear list styles */\\n  /* Auto-place container */\\n  /* Auto-placed GUI's */\\n  /* Line items that don't contain folders. */\\n  /** Folder nam..."
+    },
+    {
+      "key": "xss_raw_html",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\frontend\\src\\assets\\private\\stats.min.js",
+      "line": 3,
+      "text": "i.innerHTML=\"FPS\";a.appendChild(i);var c=document.createElement(\"div\");c.id=\"fpsGraph\";c.style.cssText=\"position:relative;width:74px;height:30px;background-c..."
+    },
+    {
+      "key": "xss_raw_html",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\frontend\\src\\assets\\private\\stats.min.js",
+      "line": 4,
+      "text": "k.id=\"msText\";k.style.cssText=\"color:#0f0;font-family:Helvetica,Arial,sans-serif;font-size:9px;font-weight:bold;line-height:15px\";k.innerHTML=\"MS\";d.appendCh..."
+    },
+    {
+      "key": "xss_raw_html",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\frontend\\src\\assets\\private\\three.js",
+      "line": 11354,
+      "text": "e.innerHTML = \"Loading ...\";"
+    },
+    {
+      "key": "xss_raw_html",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\frontend\\src\\assets\\private\\three.js",
+      "line": 11375,
+      "text": "this.statusDomElement.innerHTML = message;"
+    },
+    {
+      "key": "jwt_usage",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\frontend\\src\\app\\last-login-ip\\last-login-ip.component.ts",
+      "line": 8,
+      "text": "import * as jwtDecode from 'jwt-decode'"
+    },
+    {
+      "key": "secret",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\frontend\\src\\app\\login\\login.component.ts",
+      "line": 53,
+      "text": "public testingPassword = 'IamUsedForTesting'"
+    },
+    {
+      "key": "sql_injection",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\frontend\\src\\app\\Services\\address.service.ts",
+      "line": 39,
+      "text": "return this.http.delete(`${this.host}/${id}`).pipe(map((response: any) => response.data), catchError((err) => { throw err }))"
+    },
+    {
+      "key": "sql_injection",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\frontend\\src\\app\\Services\\basket.service.ts",
+      "line": 41,
+      "text": "return this.http.delete(`${this.host}/${id}`).pipe(map((response: any) => response.data), catchError((error) => { throw error }))"
+    },
+    {
+      "key": "sql_injection",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\frontend\\src\\app\\Services\\feedback.service.ts",
+      "line": 31,
+      "text": "return this.http.delete(`${this.host}/${id}`).pipe(map((response: any) => response.data), catchError((err) => { throw err }))"
+    },
+    {
+      "key": "sql_injection",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\frontend\\src\\app\\Services\\payment.service.ts",
+      "line": 34,
+      "text": "return this.http.delete(`${this.host}/${id}`).pipe(map((response: any) => response.data), catchError((err) => { throw err }))"
+    },
+    {
+      "key": "sql_injection",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\dbSchemaChallenge_1.ts",
+      "line": 5,
+      "text": "models.sequelize.query(\"SELECT * FROM Products WHERE ((name LIKE '%\"+criteria+\"%' OR description LIKE '%\"+criteria+\"%') AND deletedAt IS NULL) ORDER BY name\")"
+    },
+    {
+      "key": "sql_injection",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\dbSchemaChallenge_3.ts",
+      "line": 11,
+      "text": "models.sequelize.query(`SELECT * FROM Products WHERE ((name LIKE '%${criteria}%' OR description LIKE '%${criteria}%') AND deletedAt IS NULL) ORDER BY name`)"
+    },
+    {
+      "key": "secret",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\loginAdminChallenge_1.ts",
+      "line": 20,
+      "text": "models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt ..."
+    },
+    {
+      "key": "sql_injection",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\loginAdminChallenge_1.ts",
+      "line": 20,
+      "text": "models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt ..."
+    },
+    {
+      "key": "secret",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\loginAdminChallenge_2.ts",
+      "line": 17,
+      "text": "models.sequelize.query(`SELECT * FROM Users WHERE email = $1 AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`,"
+    },
+    {
+      "key": "sql_injection",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\loginAdminChallenge_2.ts",
+      "line": 17,
+      "text": "models.sequelize.query(`SELECT * FROM Users WHERE email = $1 AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`,"
+    },
+    {
+      "key": "secret",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\loginBenderChallenge_1.ts",
+      "line": 20,
+      "text": "models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt ..."
+    },
+    {
+      "key": "sql_injection",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\loginBenderChallenge_1.ts",
+      "line": 20,
+      "text": "models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt ..."
+    },
+    {
+      "key": "secret",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\loginBenderChallenge_3.ts",
+      "line": 17,
+      "text": "models.sequelize.query(`SELECT * FROM Users WHERE email = :mail AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`,"
+    },
+    {
+      "key": "sql_injection",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\loginBenderChallenge_3.ts",
+      "line": 17,
+      "text": "models.sequelize.query(`SELECT * FROM Users WHERE email = :mail AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`,"
+    },
+    {
+      "key": "secret",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\loginBenderChallenge_4.ts",
+      "line": 17,
+      "text": "models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt ..."
+    },
+    {
+      "key": "sql_injection",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\loginBenderChallenge_4.ts",
+      "line": 17,
+      "text": "models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt ..."
+    },
+    {
+      "key": "secret",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\loginJimChallenge_2.ts",
+      "line": 17,
+      "text": "models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt ..."
+    },
+    {
+      "key": "sql_injection",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\loginJimChallenge_2.ts",
+      "line": 17,
+      "text": "models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt ..."
+    },
+    {
+      "key": "secret",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\loginJimChallenge_4.ts",
+      "line": 20,
+      "text": "models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt ..."
+    },
+    {
+      "key": "sql_injection",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\loginJimChallenge_4.ts",
+      "line": 20,
+      "text": "models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt ..."
+    },
+    {
+      "key": "sql_injection",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\unionSqlInjectionChallenge_1.ts",
+      "line": 6,
+      "text": "models.sequelize.query(`SELECT * FROM Products WHERE ((name LIKE '%${criteria}%' OR description LIKE '%${criteria}%') AND deletedAt IS NULL) ORDER BY name`)"
+    },
+    {
+      "key": "sql_injection",
+      "file": "C:\\Users\\mathe\\Desktop\\workspace\\tcc\\tcc-codigos\\data\\juice-shop-source\\data\\static\\codefixes\\unionSqlInjectionChallenge_3.ts",
+      "line": 10,
+      "text": "models.sequelize.query(`SELECT * FROM Products WHERE ((name LIKE '%${criteria}%' OR description LIKE '%${criteria}%') AND deletedAt IS NULL) ORDER BY name`)"
+    },
+    {
+      "key": "semgrep:javascript.audit.detect-replaceall-sanitization.detect-replaceall-sanitization",
+      "file": "data\\juice-shop-source\\data\\static\\codefixes\\restfulXssChallenge_2.ts",
+      "line": 59,
+      "text": "Detected a call to `replaceAll()` in an attempt to HTML escape the string `tableData[i].description`. Manually sanitizing input through a manually built list can be circumvented in many situations, and it's better to use a well known sanitization library such as `sanitize-html` or `DOMPurify`."
+    },
+    {
+      "key": "semgrep:javascript.sequelize.security.audit.sequelize-injection-express.express-sequelize-injection",
+      "file": "data\\juice-shop-source\\data\\static\\codefixes\\dbSchemaChallenge_1.ts",
+      "line": 5,
+      "text": "Detected a sequelize statement that is tainted by user-input. This could lead to SQL injection if the variable is user-controlled and is not properly sanitized. In order to prevent SQL injection, it is recommended to use parameterized queries or prepared statements."
+    },
+    {
+      "key": "semgrep:javascript.sequelize.security.audit.seque‌​lize-injection-express.express-sequelize-injection",
+      "file": "data\\juice-shop-source\\data\\static\\codefixes\\dbSchemaChallenge_3.ts",
+      "line": 11,
+      "text": "Detected a sequelize statement that is tainted by user-input. This could lead to SQL injection if the variable is user-controlled and is not properly sanitized. In order to prevent SQL injection, it is recommended to use parameterized queries or prepared statements."
+    },
+    {
+      "key": "semgrep:javascript.sequelize.security.audit.sequelize-injection-express.express-sequelize-injection",
+      "file": "data\\juice-shop-source\\data\\static\\codefixes\\unionSqlInjectionChallenge_1.ts",
+      "line": 6,
+      "text": "Detected a sequelize statement that is tainted by user-input. This could lead to SQL injection if the variable is user-controlled and is not properly sanitized. In order to prevent SQL injection, it is recommended to use parameterized queries or prepared statements."
+    },
+    {
+      "key": "semgrep:javascript.sequelize.security.audit.sequelize-injection-express.express-sequelize-injection",
+      "file": "data\\juice-shop-source\\data\\static\\codefixes\\unionSqlInjectionChallenge_3.ts",
+      "line": 10,
+      "text": "Detected a sequelize statement that is tainted by user-input. This could lead to SQL injection if the variable is user-controlled and is not properly sanitized. In order to prevent SQL injection, it is recommended to use parameterized queries or prepared statements."
+    },
+    {
+      "key": "semgrep:generic.secrets.security.detected-generic-secret.detected-generic-secret",
+      "file": "data\\juice-shop-source\\data\\static\\users.yml",
+      "line": 150,
+      "text": "Generic Secret detected"
+    },
+    {
+      "key": "semgrep:javascript.lang.security.audit.prototype-pollution.prototype-pollution-loop.prototype-pollution-loop",
+      "file": "data\\juice-shop-source\\frontend\\src\\hacking-instructor\\helpers\\helpers.ts",
+      "line": 38,
+      "text": "Possibility of prototype polluting function detected. By adding or modifying attributes of an object prototype, it is possible to create attributes that exist on every object, or replace critical attributes with malicious ones."
+    },
+    {
+      "key": "semgrep:javascript.browser.security.insecure-document-method.insecure-document-method",
+      "file": "data\\juice-shop-source\\frontend\\src\\hacking-instructor\\index.ts",
+      "line": 122,
+      "text": "User controlled data in methods like `innerHTML`, `outerHTML` or `document.write` is an anti-pattern that can lead to XSS vulnerabilities"
+    },
+    {
+      "key": "semgrep:javascript.lang.security.audit.hardcoded-hmac-key.hardcoded-hmac-key",
+      "file": "data\\juice-shop-source\\lib\\insecurity.ts",
+      "line": 44,
+      "text": "Detected a hardcoded hmac key. Avoid hardcoding secrets and consider using an alternate option such as reading the secret from a config file or using an environment variable."
+    },
+    {
+      "key": "semgrep:javascript.express.security.audit.express-detect-notevil-usage.express-detect-notevil-usage",
+      "file": "data\\juice-shop-source\\routes\\b2bOrder.ts",
+      "line": 23,
+      "text": "Detected usage of the `notevil` package, which is unmaintained and has vulnerabilities. Using any sort of `eval()` functionality can be very dangerous, but if you must, the `eval` package is an up to date alternative. Be sure that only trusted input reaches an `eval()` function."
+    },
+    {
+      "key": "semgrep:javascript.jsonwebtoken.security.jwt-hardcode.hardcoded-jwt-secret",
+      "file": "data\\juice-shop-source\\lib\\insecurity.ts",
+      "line": 56,
+      "text": "A hard-coded credential was detected. It is not recommended to store credentials in source-code, as this risks secrets being leaked and used by either an internal or external malicious adversary. It is recommended to use environment variables to securely provide credentials or retrieve credentials from a secure vault or HSM (Hardware Security Module)."
+    },
+    {
+      "key": "semgrep:javascript.express.security.injection.raw-html-format.raw-html-format",
+      "file": "data\\juice-shop-source\\routes\\chatbot.ts",
+      "line": 197,
+      "text": "User data flows into the host portion of this manually-constructed HTML. This can introduce a Cross-Site-Scripting (XSS) vulnerability if this comes from user-provided input. Consider using a sanitization library such as DOMPurify to sanitize the HTML within."
+    },
+    {
+      "key": "semgrep:javascript.express.security.audit.express-res-sendfile.express-res-sendfile",
+      "file": "data\\juice-shop-source\\routes\\fileServer.ts",
+      "line": 33,
+      "text": "The application processes user-input, this is passed to res.sendFile which can allow an attacker to arbitrarily read files on the system through path traversal. It is recommended to perform input validation in addition to canonicalizing the path. This allows you to validate the path against the intended directory it should be accessing."
+    },
+    {
+      "key": "semgrep:javascript.express.security.audit.express-libxml-vm-noent.express-libxml-vm-noent",
+      "file": "data\\juice-shop-source\\routes\\fileUpload.ts",
+      "line": 83,
+      "text": "Detected use of parseXml() function with the `noent` field set to `true`. This can lead to an XML External Entities (XXE) attack if untrusted data is passed into it."
+    },
+    {
+      "key": "semgrep:javascript.express.security.audit.express-res-sendfile.express-res-sendfile",
+      "file": "data\\juice-shop-source\\routes\\keyServer.ts",
+      "line": 14,
+      "text": "The application processes user-input, this is passed to res.sendFile which can allow an attacker to arbitrarily read files on the system through path traversal. It is recommended to perform input validation in addition to canonicalizing the path. This allows you to validate the path against the intended directory it should be accessing."
+    },
+    {
+      "key": "semgrep:javascript.lang.security.audit.code-string-concat.code-string-concat",
+      "file": "data\\juice-shop-source\\routes\\userProfile.ts",
+      "line": 62,
+      "text": "Found data from an Express or Next web request flowing to `eval`. If this data is user-controllable this can lead to execution of arbitrary system commands in the context of your application process. Avoid `eval` whenever possible."
+    },
+    {
+      "key": "semgrep:javascript.sequelize.security.audit.sequelize-injection-express.express-sequelize-injection",
+      "file": "data\\juice-shop-source\\routes\\search.ts",
+      "line": 23,
+      "text": "Detected a sequelize statement that is tainted by user-input. This could lead to SQL injection if the variable is user-controlled and is not properly sanitized. In order to prevent SQL injection, it is recommended to use parameterized queries or prepared statements."
+    },
+    {
+      "key": "semgrep:javascript.lang.security.audit.unsafe-formatstring.unsafe-formatstring",
+      "file": "data\\juice-shop-source\\server.ts",
+      "line": 154,
+      "text": "Detected string concatenation with a non-literal variable in a util.format / console.log function. If an attacker injects a format specifier in the string, it will forge the log message. Try to use constant values for the format string."
+    },
+    {
+      "key": "semgrep:javascript.express.security.audit.xss.pug.explicit-unescape.template-explicit-unescape",
+      "file": "data\\juice-shop-source\\views\\promotionVideo.pug",
+      "line": 79,
+      "text": "Detected an explicit unescape in a Pug template, using either '!=' or '!{...}'. If external data can reach these locations, your application is exposed to a cross-site scripting (XSS) vulnerability. If you must do this, ensure no external data can reach this location."
+    }
+  ]
+}

@@ -28,7 +28,7 @@ PATTERNS = {
     "redos": r"new\s+RegExp\s*\(.*req\.",
 
     # === Criptografia / Autenticação ===
-    "insecure_randomness": r"(Math\.random|crypto\.createHash\('md5'|'sha1')|md5\()",  # RNG fraco
+    "insecure_randomness": r"(Math\.random|crypto\.createHash\('md5'|'sha1'\)|md5\()",  # RNG fraco
     "hardcoded_secret": r"(api_key|secret|password)\s*=\s*['\"][A-Za-z0-9/+=]{8,}",  # Segredo hardcoded
     "jwt_usage": r"jwt\.(sign|verify|decode)",  # uso de JWT
     "weak_password_hash": r"(md5|sha1|bcrypt\.hashSync\(.*1\))",  # hash fraco ou bcrypt com custo baixo
@@ -51,6 +51,23 @@ PATTERNS = {
     "untrusted_source_inclusion": r"<script.*src=.*http.*>",
 }
 
+# Diretórios e arquivos a ignorar para reduzir falsos positivos
+DIR_SKIP = {"node_modules", "dist", "build", "out", "coverage", "__pycache__", ".git", ".venv", "venv"}
+NAME_SKIP_PAT = re.compile(r"(\.min\.|\.spec\.|\.test\.|\.mock\.|\.snap\.|\.d\.ts$)", re.I)
+
+# Compila os padrões com tolerância a erros
+def _compile_patterns(raw: dict):
+    compiled = []
+    for key, pat in raw.items():
+        try:
+            compiled.append((key, re.compile(pat, re.IGNORECASE)))
+        except re.error as e:
+            print(f"[SCANNER] Aviso: padrão inválido '{key}': {e}")
+            continue
+    return compiled
+
+COMPILED_PATTERNS = _compile_patterns(PATTERNS)
+
 def scan_file(file_path: str):
     """
     Escaneia um arquivo em busca de padrões definidos em PATTERNS.
@@ -61,14 +78,18 @@ def scan_file(file_path: str):
         with open(file_path, "r", encoding="utf-8", errors="ignore") as f:
             lines = f.readlines()
             for i, line in enumerate(lines, start=1):
-                for key, pattern in PATTERNS.items():
-                    if re.search(pattern, line, re.IGNORECASE):
-                        findings.append({
-                            "key": key,
-                            "file": file_path,
-                            "line": i,
-                            "text": line.strip()
-                        })
+                for key, cregex in COMPILED_PATTERNS:
+                    try:
+                        if cregex.search(line):
+                            findings.append({
+                                "key": key,
+                                "file": file_path,
+                                "line": i,
+                                "text": line.strip()
+                            })
+                    except re.error:
+                        # Ignora linhas problemáticas para o engine de regex
+                        continue
     except Exception as e:
         print(f"[SCANNER] Erro ao ler {file_path}: {e}")
     return findings
@@ -78,8 +99,13 @@ def scan_directory(directory: str):
     Escaneia recursivamente um diretório procurando vulnerabilidades.
     """
     all_findings = []
-    for root, _, files in os.walk(directory):
+    for root, dirs, files in os.walk(directory):
+        # Filtrar diretórios ruidosos
+        dirs[:] = [d for d in dirs if d not in DIR_SKIP]
         for file in files:
+            # Ignorar arquivos de teste/mocks/minificados
+            if NAME_SKIP_PAT.search(file):
+                continue
             if file.endswith((".js", ".ts", ".py", ".java", ".go")):  # linguagens alvo
                 path = os.path.join(root, file)
                 file_findings = scan_file(path)

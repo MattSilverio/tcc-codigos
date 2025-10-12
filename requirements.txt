@@ -1,7 +1,11 @@
-# Para o servidor de IA
-Flask
-google-generativeai
-python-dotenv
+# LLM local com Hugging Face Transformers (necessário para llm_reviewer.py e ai_reviewer.py)
+transformers>=4.44.0
+torch>=2.3.0
+accelerate>=0.33.0
+safetensors>=0.4.3
 
-# Para o orquestrador
-requests
+# Scanner preferencial (CLI)
+semgrep>=1.90.0
+
+# Cliente HTTP para backend Ollama (local)
+requests>=2.32.0

@@ -1,0 +1,54 @@
+{
+  "runs": [
+    {
+      "timestamp": "20251012_020525",
+      "target": "data\\juice-shop-source",
+      "facts": "runs\\20251012_020525\\fatos.json",
+      "facts_filtered_codebert": "runs\\20251012_020525\\fatos_filtrados.json",
+      "facts_filtered_llm": "runs\\20251012_020525\\fatos_filtrados_llm.json",
+      "report_md": "runs\\20251012_020525\\REPORT.md",
+      "report_json": "runs\\20251012_020525\\analysis.json",
+      "metrics": "runs\\20251012_020525\\metrics.json"
+    },
+    {
+      "timestamp": "20251012_023032",
+      "target": "data\\juice-shop-source",
+      "facts": "runs\\20251012_023032\\fatos.json",
+      "facts_filtered_codebert": "runs\\20251012_023032\\fatos_filtrados.json",
+      "facts_filtered_llm": "runs\\20251012_023032\\fatos_filtrados_llm.json",
+      "report_md": "runs\\20251012_023032\\REPORT.md",
+      "report_json": "runs\\20251012_023032\\analysis.json",
+      "metrics": "runs\\20251012_023032\\metrics.json"
+    },
+    {
+      "timestamp": "20251012_024107",
+      "target": "data\\juice-shop-source",
+      "facts": "runs\\20251012_024107\\fatos.json",
+      "facts_filtered_codebert": "runs\\20251012_024107\\fatos_filtrados.json",
+      "facts_filtered_llm": "runs\\20251012_024107\\fatos_filtrados_llm.json",
+      "report_md": "runs\\20251012_024107\\REPORT.md",
+      "report_json": "runs\\20251012_024107\\analysis.json",
+      "metrics": "runs\\20251012_024107\\metrics.json"
+    },
+    {
+      "timestamp": "20251012_024434",
+      "target": "data\\juice-shop-source",
+      "facts": "runs\\20251012_024434\\fatos.json",
+      "facts_filtered_codebert": "runs\\20251012_024434\\fatos_filtrados.json",
+      "facts_filtered_llm": "runs\\20251012_024434\\fatos_filtrados_llm.json",
+      "report_md": "runs\\20251012_024434\\REPORT.md",
+      "report_json": "runs\\20251012_024434\\analysis.json",
+      "metrics": "runs\\20251012_024434\\metrics.json"
+    },
+    {
+      "timestamp": "20251012_043845",
+      "target": "data\\juice-shop-source",
+      "facts": "runs\\20251012_043845\\fatos.json",
+      "facts_filtered_codebert": null,
+      "facts_filtered_llm": "runs\\20251012_043845\\fatos_filtrados_llm.json",
+      "report_md": "runs\\20251012_043845\\REPORT.md",
+      "report_json": "runs\\20251012_043845\\analysis.json",
+      "metrics": "runs\\20251012_043845\\metrics.json"
+    }
+  ]
+}
